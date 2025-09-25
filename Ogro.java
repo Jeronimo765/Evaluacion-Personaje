@@ -20,7 +20,6 @@ public class Ogro extends Personaje{
         System.out.println("El personaje devora cuando:" + getDevorar());
     }
 
-    @Override
     public void superPoder(){
         System.out.println("El super poder es la Invisibilidad");
     }

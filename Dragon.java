@@ -19,7 +19,6 @@ public class Dragon extends Personaje{
        System.out.println("El personaje vota fuego cuando:" + getVotaFuego());
     }
 
-    @Override
     public void superPoder(){
         System.out.println("El super poder es la inteligencia");
     }
